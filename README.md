@@ -28,7 +28,7 @@ Voici le Dataset : [Dataset](https://github.com/landryne-h/Analyse-des-flux-serv
 + Corrélation entre volume, traitement et efficacité 
 
 ### Aperçu du Dashboard
-<img width="1500" height="858" alt="Dashboard_perf service client" src="https://github.com/user-attachments/assets/9ce834bf-f4df-480d-ace9-c9fc241564dc" />
+<img width="1500" height="858" alt="Dashboard_perf service client" src="[https://github.com/user-attachments/assets/9ce834bf-f4df-480d-ace9-c9fc241564dc](https://github.com/landryne-h/Analyse-des-flux-service-client/blob/main/Dashboard%20pbi.JPG)" />
 
 Accéder au fichier Excel ici : [Rendu](https://github.com/landryne-h/Analyse-des-flux-service-client/raw/ebdb7820e70375570884dd5e8df84a2c36f52c57/Analyse%20des%20Flux%20Service%20Client.xlsx)\
 Accéder au Dashboard Power BI ici : [Voir](https://github.com/landryne-h/Analyse-des-flux-service-client/blob/main/Analyse%20des%20flux%20de%20service%20clients.pbix)
